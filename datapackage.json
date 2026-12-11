@@ -11,10 +11,10 @@
       "mediatype": "text/csv",
       "compression": "gz",
       "encoding": "utf-8",
-      "hash": "sha256:60348d93e95210dae92df9445555fa5f2517842b5fab98b813041b2d29af6d1a",
-      "bytes": 385255,
+      "hash": "sha256:e786c81d8e8e083c62686de3d804180afc4dd71f98bb6dbb3b5a7ee4562cbaa8",
+      "bytes": 385766,
       "fields": 36,
-      "rows": 8286,
+      "rows": 8303,
       "schema": {
         "fields": [
           {
@@ -358,10 +358,10 @@
       "mediatype": "text/csv",
       "compression": "gz",
       "encoding": "utf-8",
-      "hash": "sha256:5b4035bc4503fa0fda436dd609b05030d00aed17c1a3ba21e7d5556dc894ac89",
-      "bytes": 911815,
+      "hash": "sha256:64d4e8c1a53d40667a07204bd7a6ef02e5eac1c3f3f36ce706793eacf4e633ec",
+      "bytes": 914290,
       "fields": 31,
-      "rows": 37931,
+      "rows": 38043,
       "schema": {
         "fields": [
           {
@@ -665,10 +665,10 @@
       "mediatype": "text/csv",
       "compression": "gz",
       "encoding": "utf-8",
-      "hash": "sha256:b6f7e9c0d22d1100ca23c1b53b15c94acd625fe0bd16cec9e20d3acf125599de",
-      "bytes": 181198,
+      "hash": "sha256:c7ab55c9f8993adfbef0ec09fc89d25b4c259fd95b1bdccc00ece22519fee765",
+      "bytes": 180093,
       "fields": 29,
-      "rows": 3372,
+      "rows": 3373,
       "schema": {
         "fields": [
           {
@@ -949,10 +949,10 @@
       "mediatype": "text/csv",
       "compression": "gz",
       "encoding": "utf-8",
-      "hash": "sha256:b4998a61318f7bcc4c0fb9daa68fdb6c2cc7ef20a85cecff88b680a4db8e2fac",
-      "bytes": 84920322,
+      "hash": "sha256:76ce753327a67b9ab1cc97581d44a54c340ca1dac5161449c6226124c29a7131",
+      "bytes": 83927316,
       "fields": 47,
-      "rows": 1078766,
+      "rows": 1083608,
       "schema": {
         "fields": [
           {
@@ -1030,8 +1030,13 @@
             }
           },
           {
-            "name": "uo_fin_nome",
-            "type": "string"
+            "name": "uo_financiadora_nome",
+            "type": "string",
+            "title": "Unidade Orçamentária Financiadora - Nome",
+            "description": "Nome da unidade orçamentária que financia despesas de outro órgão por meio do repasse da receita arrecadada.\n",
+            "constraints": {
+              "maxLength": 500
+            }
           },
           {
             "name": "funcao_cod",
@@ -1293,7 +1298,7 @@
               "99999999999999"
             ],
             "constraints": {
-              "pattern": "^((\\d{2}\\.\\d{3}\\.\\d{3}/\\d{4}-\\d{2}|\\d{3}\\.\\d{3}\\.\\d{3}[/-]\\d{2}|CPF:[0-9a-f]{32})|CPF:[0-9a-f]{32})$"
+              "pattern": "^((\\d{2}\\.\\d{3}\\.\\d{3}/\\d{4}-\\d{2}|\\d{3}\\.\\d{3}\\.\\d{3}[/-]\\d{2})|CPF:[0-9a-f]{32})$"
             }
           },
           {
@@ -1392,10 +1397,10 @@
       "mediatype": "text/csv",
       "compression": "gz",
       "encoding": "utf-8",
-      "hash": "sha256:169377ff196955d3a31be660ec4d902b1ec2669cef9943928c61b3939b09476e",
-      "bytes": 10948,
+      "hash": "sha256:87c85f9ab61d26be572876c0b16547abe51f80a5e71cbc93cd80da27983db104",
+      "bytes": 11008,
       "fields": 29,
-      "rows": 430,
+      "rows": 435,
       "schema": {
         "fields": [
           {
@@ -1686,10 +1691,10 @@
       "mediatype": "text/csv",
       "compression": "gz",
       "encoding": "utf-8",
-      "hash": "sha256:abbf081caae02e497b33911d5b9a9007e62c1de6c6773413c1fdca9dc681e4ea",
-      "bytes": 339968,
+      "hash": "sha256:e0d3e414f7da5cbed8fa2874d067df74718bfe8e82ca76c858d340570f39d820",
+      "bytes": 341326,
       "fields": 32,
-      "rows": 9299,
+      "rows": 9332,
       "schema": {
         "fields": [
           {
@@ -1981,10 +1986,10 @@
       "mediatype": "text/csv",
       "compression": "gz",
       "encoding": "utf-8",
-      "hash": "sha256:8d30fd7a82ba2b7d117afb1bce5431393732159c04ebb317cc5cd79727f43808",
-      "bytes": 11088613,
+      "hash": "sha256:49915c19d9448fa07b3f7df83f9df054e9ef31d4bb7a3265164636c798c49b5b",
+      "bytes": 11082804,
       "fields": 57,
-      "rows": 222764,
+      "rows": 222803,
       "schema": {
         "fields": [
           {
@@ -2062,8 +2067,13 @@
             }
           },
           {
-            "name": "uo_fin_nome",
-            "type": "string"
+            "name": "uo_financiadora_nome",
+            "type": "string",
+            "title": "Unidade Orçamentária Financiadora - Nome",
+            "description": "Nome da unidade orçamentária que financia despesas de outro órgão por meio do repasse da receita arrecadada.\n",
+            "constraints": {
+              "maxLength": 500
+            }
           },
           {
             "name": "upg_cod",
@@ -2286,7 +2296,7 @@
               "99999999999999"
             ],
             "constraints": {
-              "pattern": "^((\\d{2}\\.\\d{3}\\.\\d{3}/\\d{4}-\\d{2}|\\d{3}\\.\\d{3}\\.\\d{3}[/-]\\d{2}|CPF:[0-9a-f]{32})|CPF:[0-9a-f]{32})$"
+              "pattern": "^((\\d{2}\\.\\d{3}\\.\\d{3}/\\d{4}-\\d{2}|\\d{3}\\.\\d{3}\\.\\d{3}[/-]\\d{2})|CPF:[0-9a-f]{32})$"
             }
           },
           {
@@ -2502,7 +2512,7 @@
       "mediatype": "text/csv",
       "compression": "gz",
       "encoding": "utf-8",
-      "hash": "sha256:7c40c5001c7e384be3598ab9923f97755b5643293116746555c52488ce1e4699",
+      "hash": "sha256:78c86ec22b33cd8e38d6577aeedc6bdc3b059b9c136277e6fbe417a1dcd0477d",
       "bytes": 16401,
       "fields": 24,
       "rows": 804,
@@ -2730,34 +2740,5 @@
     }
   ],
   "owner_org": "secretaria-de-estado-de-planejamento-e-gestao-seplag",
-  "custom": [
-    {
-      "sources": [
-        {
-          "id": "relatorios",
-          "source": "https://github.com/splor-mg/regras-orcamentarias-mg/tree/main/rules/DCAF/relatorios"
-        }
-      ]
-    },
-    {
-      "flows": [
-        {
-          "id": "receita",
-          "description": "regras para aplicação nos recursos: receita",
-          "rules": [
-            "is_asps_rec",
-            "is_impostos"
-          ]
-        },
-        {
-          "id": "despesa",
-          "description": "regras para aplicação nos recursos: execucao, cota, credito",
-          "rules": [
-            "is_asps_desp"
-          ]
-        }
-      ]
-    }
-  ],
-  "updated_at": "2026-12-09T22:35:33"
+  "updated_at": "2026-12-11T00:14:24"
 }

@@ -11,10 +11,15 @@
       "mediatype": "text/csv",
       "compression": "gz",
       "encoding": "utf-8",
-      "hash": "sha256:abb48e258a5ca3562873049adec715d7b084fab278a26a3922e145e35c870d28",
-      "bytes": 386024,
-      "fields": 36,
-      "rows": 8310,
+      "hash": "sha256:8f174d235f973fdb2e86ccf6bf6ee5b65d0ba4cc0397dc4f3e745e440563a52a",
+      "bytes": 386628,
+      "fields": 34,
+      "rows": 8498,
+      "dialect": {
+        "csv": {
+          "delimiter": ","
+        }
+      },
       "schema": {
         "fields": [
           {
@@ -327,24 +332,6 @@
             "type": "number",
             "title": "Valor Crédito Autorizado",
             "description": "Valor total, em reais, correspondente ao somatório dos créditos disponíveis para a execução da despesa.\n"
-          },
-          {
-            "name": "intra_saude",
-            "type": "boolean",
-            "title": "Intraorçamentária de saúde",
-            "description": "Indica se a despesa corresponde a uma operação intraorçamentária de Ações e Serviços Públicos de Saúde (ASPS).\nA LC 141/2012, que regulamenta o art. 198, § 2º da CF/88, determina que as despesas com ASPS sejam financiadas com recursos movimentados por meio dos fundos de saúde.\nDesde 2014, o Estado de Minas Gerais operacionaliza esse processo por meio de operações intraorçamentárias, com transação via Fundo Estadual de Saúde de toda a despesa executada pelas entidades da Administração Indireta.\nAssume `True` quando a despesa se enquadra nessa situação e `False` caso contrário.\n",
-            "constraints": {
-              "required": true
-            }
-          },
-          {
-            "name": "asps",
-            "type": "boolean",
-            "title": "Ações e Serviços Públicos de Saúde (ASPS)",
-            "description": "Indica se o registro compõe o cálculo do cumprimento do percentual mínimo de aplicação em Ações e Serviços Públicos de Saúde (ASPS). Para receitas, identifica as que integram a base de cálculo do mínimo. Para despesas, identifica as que podem ser computadas para fins do mínimo constitucional.\nA CF/88 determina que os Estados apliquem anualmente em ASPS recursos mínimos derivados da aplicação de percentuais sobre o produto da arrecadação dos impostos a que se refere o art. 155 e dos recursos de que tratam os arts. 157 e 159, inciso I, alínea a, e inciso II, deduzidas as parcelas transferidas aos Municípios.\nA LC 141/2012 regulamentou a CF/88 e estabeleceu as normas de cálculo do montante mínimo a ser aplicado, bem como o percentual mínimo de 12% ao ano.\nDe 2008 a 2011, as despesas da COPASA foram consideradas no atendimento constitucional. Como essas despesas não constam no orçamento fiscal, não podem ser obtidas nas bases de execução da despesa.\nA partir de 2023, considera-se que toda a despesa para o cumprimento do mínimo deve ser realizada na Fonte 10. Eventuais despesas realizadas na Fonte 15 não são computadas.\nAssume `True` quando o registro se enquadra nessa situação e `False` caso contrário.\n",
-            "constraints": {
-              "required": true
-            }
           }
         ]
       }
@@ -358,10 +345,15 @@
       "mediatype": "text/csv",
       "compression": "gz",
       "encoding": "utf-8",
-      "hash": "sha256:b03579f81174dac38bebd300d39f26cff1174919c19fbf82e147fb437c9858a8",
-      "bytes": 917709,
-      "fields": 31,
-      "rows": 38236,
+      "hash": "sha256:7c9449fd989fb9df19ab313691b2a3b89f9550b44757fb967deebe210c0f1421",
+      "bytes": 920030,
+      "fields": 30,
+      "rows": 38814,
+      "dialect": {
+        "csv": {
+          "delimiter": ","
+        }
+      },
       "schema": {
         "fields": [
           {
@@ -643,15 +635,6 @@
             "type": "number",
             "title": "Valor Cota Aprovada Líquida",
             "description": "Valor líquido, em reais, da cota aprovada.\n"
-          },
-          {
-            "name": "asps",
-            "type": "boolean",
-            "title": "Ações e Serviços Públicos de Saúde (ASPS)",
-            "description": "Indica se o registro compõe o cálculo do cumprimento do percentual mínimo de aplicação em Ações e Serviços Públicos de Saúde (ASPS). Para receitas, identifica as que integram a base de cálculo do mínimo. Para despesas, identifica as que podem ser computadas para fins do mínimo constitucional.\nA CF/88 determina que os Estados apliquem anualmente em ASPS recursos mínimos derivados da aplicação de percentuais sobre o produto da arrecadação dos impostos a que se refere o art. 155 e dos recursos de que tratam os arts. 157 e 159, inciso I, alínea a, e inciso II, deduzidas as parcelas transferidas aos Municípios.\nA LC 141/2012 regulamentou a CF/88 e estabeleceu as normas de cálculo do montante mínimo a ser aplicado, bem como o percentual mínimo de 12% ao ano.\nDe 2008 a 2011, as despesas da COPASA foram consideradas no atendimento constitucional. Como essas despesas não constam no orçamento fiscal, não podem ser obtidas nas bases de execução da despesa.\nA partir de 2023, considera-se que toda a despesa para o cumprimento do mínimo deve ser realizada na Fonte 10. Eventuais despesas realizadas na Fonte 15 não são computadas.\nAssume `True` quando o registro se enquadra nessa situação e `False` caso contrário.\n",
-            "constraints": {
-              "required": true
-            }
           }
         ]
       }
@@ -665,10 +648,15 @@
       "mediatype": "text/csv",
       "compression": "gz",
       "encoding": "utf-8",
-      "hash": "sha256:d5d882d705bccf0fcbad8041d6fd7e43e346c441b50ad5f276b6d1dad973c81e",
-      "bytes": 179526,
-      "fields": 29,
-      "rows": 3373,
+      "hash": "sha256:ad6d252aa3d9b92feb6c49627491c5633f2bb995b30214dfadc9a6789aec6d6a",
+      "bytes": 176383,
+      "fields": 27,
+      "rows": 3386,
+      "dialect": {
+        "csv": {
+          "delimiter": ","
+        }
+      },
       "schema": {
         "fields": [
           {
@@ -918,24 +906,6 @@
             "constraints": {
               "minimum": 0
             }
-          },
-          {
-            "name": "intra_saude",
-            "type": "boolean",
-            "title": "Intraorçamentária de saúde",
-            "description": "Indica se a despesa corresponde a uma operação intraorçamentária de Ações e Serviços Públicos de Saúde (ASPS).\nA LC 141/2012, que regulamenta o art. 198, § 2º da CF/88, determina que as despesas com ASPS sejam financiadas com recursos movimentados por meio dos fundos de saúde.\nDesde 2014, o Estado de Minas Gerais operacionaliza esse processo por meio de operações intraorçamentárias, com transação via Fundo Estadual de Saúde de toda a despesa executada pelas entidades da Administração Indireta.\nAssume `True` quando a despesa se enquadra nessa situação e `False` caso contrário.\n",
-            "constraints": {
-              "required": true
-            }
-          },
-          {
-            "name": "asps",
-            "type": "boolean",
-            "title": "Ações e Serviços Públicos de Saúde (ASPS)",
-            "description": "Indica se o registro compõe o cálculo do cumprimento do percentual mínimo de aplicação em Ações e Serviços Públicos de Saúde (ASPS). Para receitas, identifica as que integram a base de cálculo do mínimo. Para despesas, identifica as que podem ser computadas para fins do mínimo constitucional.\nA CF/88 determina que os Estados apliquem anualmente em ASPS recursos mínimos derivados da aplicação de percentuais sobre o produto da arrecadação dos impostos a que se refere o art. 155 e dos recursos de que tratam os arts. 157 e 159, inciso I, alínea a, e inciso II, deduzidas as parcelas transferidas aos Municípios.\nA LC 141/2012 regulamentou a CF/88 e estabeleceu as normas de cálculo do montante mínimo a ser aplicado, bem como o percentual mínimo de 12% ao ano.\nDe 2008 a 2011, as despesas da COPASA foram consideradas no atendimento constitucional. Como essas despesas não constam no orçamento fiscal, não podem ser obtidas nas bases de execução da despesa.\nA partir de 2023, considera-se que toda a despesa para o cumprimento do mínimo deve ser realizada na Fonte 10. Eventuais despesas realizadas na Fonte 15 não são computadas.\nAssume `True` quando o registro se enquadra nessa situação e `False` caso contrário.\n",
-            "constraints": {
-              "required": true
-            }
           }
         ]
       }
@@ -949,10 +919,15 @@
       "mediatype": "text/csv",
       "compression": "gz",
       "encoding": "utf-8",
-      "hash": "sha256:0482d9d6fda1d175f17261b3abb0340c192900282ea734a6f6f679af4d81dcf7",
-      "bytes": 85638790,
-      "fields": 47,
-      "rows": 1087471,
+      "hash": "sha256:3793ac04d3e57739297a408574bf9206b93977ec606ece3c2225e3fb4560f537",
+      "bytes": 84095771,
+      "fields": 46,
+      "rows": 1103593,
+      "dialect": {
+        "csv": {
+          "delimiter": ","
+        }
+      },
       "schema": {
         "fields": [
           {
@@ -1375,15 +1350,6 @@
             "type": "number",
             "title": "Valor Pago Financeiro",
             "description": "Valor referente aos pagamentos efetuados através de movimentações bancárias, escriturais e apropriação contábil da despesa.\nEsse cálculo não inclui valor de anulação de despesa paga.\n"
-          },
-          {
-            "name": "asps",
-            "type": "boolean",
-            "title": "Ações e Serviços Públicos de Saúde (ASPS)",
-            "description": "Indica se o registro compõe o cálculo do cumprimento do percentual mínimo de aplicação em Ações e Serviços Públicos de Saúde (ASPS). Para receitas, identifica as que integram a base de cálculo do mínimo. Para despesas, identifica as que podem ser computadas para fins do mínimo constitucional.\nA CF/88 determina que os Estados apliquem anualmente em ASPS recursos mínimos derivados da aplicação de percentuais sobre o produto da arrecadação dos impostos a que se refere o art. 155 e dos recursos de que tratam os arts. 157 e 159, inciso I, alínea a, e inciso II, deduzidas as parcelas transferidas aos Municípios.\nA LC 141/2012 regulamentou a CF/88 e estabeleceu as normas de cálculo do montante mínimo a ser aplicado, bem como o percentual mínimo de 12% ao ano.\nDe 2008 a 2011, as despesas da COPASA foram consideradas no atendimento constitucional. Como essas despesas não constam no orçamento fiscal, não podem ser obtidas nas bases de execução da despesa.\nA partir de 2023, considera-se que toda a despesa para o cumprimento do mínimo deve ser realizada na Fonte 10. Eventuais despesas realizadas na Fonte 15 não são computadas.\nAssume `True` quando o registro se enquadra nessa situação e `False` caso contrário.\n",
-            "constraints": {
-              "required": true
-            }
           }
         ]
       }
@@ -1397,10 +1363,15 @@
       "mediatype": "text/csv",
       "compression": "gz",
       "encoding": "utf-8",
-      "hash": "sha256:fedea769d1bd0429ee59fc1af0cf6ffbd8a6f8dce6199babbfd90d063d538123",
-      "bytes": 11018,
-      "fields": 29,
-      "rows": 436,
+      "hash": "sha256:16703e642db7669d55bfd671429bfccba681e03a87a257600f76465c0f63396d",
+      "bytes": 11726,
+      "fields": 28,
+      "rows": 465,
+      "dialect": {
+        "csv": {
+          "delimiter": ","
+        }
+      },
       "schema": {
         "fields": [
           {
@@ -1669,15 +1640,6 @@
             "constraints": {
               "minimum": 0
             }
-          },
-          {
-            "name": "asps",
-            "type": "boolean",
-            "title": "Ações e Serviços Públicos de Saúde (ASPS)",
-            "description": "Indica se o registro compõe o cálculo do cumprimento do percentual mínimo de aplicação em Ações e Serviços Públicos de Saúde (ASPS). Para receitas, identifica as que integram a base de cálculo do mínimo. Para despesas, identifica as que podem ser computadas para fins do mínimo constitucional.\nA CF/88 determina que os Estados apliquem anualmente em ASPS recursos mínimos derivados da aplicação de percentuais sobre o produto da arrecadação dos impostos a que se refere o art. 155 e dos recursos de que tratam os arts. 157 e 159, inciso I, alínea a, e inciso II, deduzidas as parcelas transferidas aos Municípios.\nA LC 141/2012 regulamentou a CF/88 e estabeleceu as normas de cálculo do montante mínimo a ser aplicado, bem como o percentual mínimo de 12% ao ano.\nDe 2008 a 2011, as despesas da COPASA foram consideradas no atendimento constitucional. Como essas despesas não constam no orçamento fiscal, não podem ser obtidas nas bases de execução da despesa.\nA partir de 2023, considera-se que toda a despesa para o cumprimento do mínimo deve ser realizada na Fonte 10. Eventuais despesas realizadas na Fonte 15 não são computadas.\nAssume `True` quando o registro se enquadra nessa situação e `False` caso contrário.\n",
-            "constraints": {
-              "required": true
-            }
           }
         ]
       }
@@ -1691,10 +1653,15 @@
       "mediatype": "text/csv",
       "compression": "gz",
       "encoding": "utf-8",
-      "hash": "sha256:c2b6f15f75cfb0e9d284206025057a327cf0e9770a775365de864251c13088bb",
-      "bytes": 342377,
-      "fields": 32,
-      "rows": 9361,
+      "hash": "sha256:1ec4f6101593e08bc33433e94b60b87d755f50e4dad7886f2cee3f7319475e30",
+      "bytes": 296842,
+      "fields": 15,
+      "rows": 9443,
+      "dialect": {
+        "csv": {
+          "delimiter": ","
+        }
+      },
       "schema": {
         "fields": [
           {
@@ -1820,159 +1787,6 @@
             "type": "number",
             "title": "Valor Efetivado Ajustado",
             "description": "Valor, em reais, da receita orçamentária efetivada ajustada.\n"
-          },
-          {
-            "name": "asps",
-            "type": "boolean",
-            "title": "Ações e Serviços Públicos de Saúde (ASPS)",
-            "description": "Indica se o registro compõe o cálculo do cumprimento do percentual mínimo de aplicação em Ações e Serviços Públicos de Saúde (ASPS). Para receitas, identifica as que integram a base de cálculo do mínimo. Para despesas, identifica as que podem ser computadas para fins do mínimo constitucional.\nA CF/88 determina que os Estados apliquem anualmente em ASPS recursos mínimos derivados da aplicação de percentuais sobre o produto da arrecadação dos impostos a que se refere o art. 155 e dos recursos de que tratam os arts. 157 e 159, inciso I, alínea a, e inciso II, deduzidas as parcelas transferidas aos Municípios.\nA LC 141/2012 regulamentou a CF/88 e estabeleceu as normas de cálculo do montante mínimo a ser aplicado, bem como o percentual mínimo de 12% ao ano.\nDe 2008 a 2011, as despesas da COPASA foram consideradas no atendimento constitucional. Como essas despesas não constam no orçamento fiscal, não podem ser obtidas nas bases de execução da despesa.\nA partir de 2023, considera-se que toda a despesa para o cumprimento do mínimo deve ser realizada na Fonte 10. Eventuais despesas realizadas na Fonte 15 não são computadas.\nAssume `True` quando o registro se enquadra nessa situação e `False` caso contrário.\n",
-            "constraints": {
-              "required": true
-            }
-          },
-          {
-            "name": "ibs",
-            "type": "boolean",
-            "title": "Imposto sobre Bens e Serviços (IBS)",
-            "description": "Indica se a receita corresponde à arrecadação do Imposto sobre Bens e Serviços (IBS), instituído pela EC 132/2023 (Reforma Tributária) e regulamentado pela LC 214/2025.\nConsidera a arrecadação bruta, que inclui principal, multas e juros de mora, dívida ativa e multas e juros de mora da dívida ativa (naturezas de receita 11165001 a 11165004).\nAplica-se a partir do exercício de 2026.\nAssume `True` quando a receita se enquadra nessa situação e `False` caso contrário.\n",
-            "constraints": {
-              "required": true
-            }
-          },
-          {
-            "name": "ibs_acessorias",
-            "type": "boolean",
-            "title": "IBS - Receitas acessórias",
-            "description": "Indica se a receita corresponde às receitas acessórias do Imposto sobre Bens e Serviços (IBS), instituído pela EC 132/2023 (Reforma Tributária) e regulamentado pela LC 214/2025.\nInclui multas e juros de mora, dívida ativa e multas e juros de mora da dívida ativa. Não inclui a arrecadação principal (naturezas de receita 11165002 a 11165004).\nAplica-se a partir do exercício de 2026.\nAssume `True` quando a receita se enquadra nessa situação e `False` caso contrário.\n",
-            "constraints": {
-              "required": true
-            }
-          },
-          {
-            "name": "ibs_principal",
-            "type": "boolean",
-            "title": "IBS - Principal",
-            "description": "Indica se a receita corresponde à arrecadação principal do Imposto sobre Bens e Serviços (IBS), instituído pela EC 132/2023 (Reforma Tributária) e regulamentado pela LC 214/2025.\nNão inclui multas e juros de mora, dívida ativa nem multas e juros de mora da dívida ativa (natureza de receita 11165001).\nAplica-se a partir do exercício de 2026.\nAssume `True` quando a receita se enquadra nessa situação e `False` caso contrário.\n",
-            "constraints": {
-              "required": true
-            }
-          },
-          {
-            "name": "icms",
-            "type": "boolean",
-            "title": "ICMS - Bruto",
-            "description": "Indica se a receita corresponde à arrecadação bruta do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação (ICMS).\nInclui principal, multas e juros de mora, dívida ativa e multas e juros de mora da dívida ativa, além da parcela destinada ao Fundo de Erradicação da Miséria (FEM).\nA identificação considera as mudanças na codificação das naturezas de receita ocorridas em 2018 e 2023.\nAssume `True` quando a receita se enquadra nessa situação e `False` caso contrário.\n",
-            "constraints": {
-              "required": true
-            }
-          },
-          {
-            "name": "icms_acessorias",
-            "type": "boolean",
-            "title": "ICMS - Receitas acessórias",
-            "description": "Indica se a receita corresponde às receitas acessórias do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação (ICMS), incluindo a parcela destinada ao Fundo de Erradicação da Miséria (FEM).\nInclui multas e juros de mora, dívida ativa e multas e juros de mora da dívida ativa. Não inclui a arrecadação principal.\nA identificação considera as mudanças na codificação das naturezas de receita ocorridas em 2018 e 2023.\nAssume `True` quando a receita se enquadra nessa situação e `False` caso contrário.\n",
-            "constraints": {
-              "required": true
-            }
-          },
-          {
-            "name": "icms_principal",
-            "type": "boolean",
-            "title": "ICMS - Principal",
-            "description": "Indica se a receita corresponde à arrecadação principal do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação (ICMS), incluindo a parcela destinada ao Fundo de Erradicação da Miséria (FEM).\nNão inclui multas e juros de mora, dívida ativa nem multas e juros de mora da dívida ativa.\nA identificação considera as mudanças na codificação das naturezas de receita ocorridas em 2018 e 2023.\nAssume `True` quando a receita se enquadra nessa situação e `False` caso contrário.\n",
-            "constraints": {
-              "required": true
-            }
-          },
-          {
-            "name": "ipva",
-            "type": "boolean",
-            "title": "IPVA - Bruto",
-            "description": "Indica se a receita corresponde à arrecadação bruta do Imposto sobre a Propriedade de Veículos Automotores (IPVA).\nInclui principal, multas e juros de mora, dívida ativa e multas e juros de mora da dívida ativa.\nA identificação considera as mudanças na codificação das naturezas de receita ocorridas em 2018 e 2023.\nAssume `True` quando a receita se enquadra nessa situação e `False` caso contrário.\n",
-            "constraints": {
-              "required": true
-            }
-          },
-          {
-            "name": "ipva_acessorias",
-            "type": "boolean",
-            "title": "IPVA - Receitas acessórias",
-            "description": "Indica se a receita corresponde às receitas acessórias do Imposto sobre a Propriedade de Veículos Automotores (IPVA).\nInclui multas e juros de mora, dívida ativa e multas e juros de mora da dívida ativa. Não inclui a arrecadação principal.\nA identificação considera as mudanças na codificação das naturezas de receita ocorridas em 2018 e 2023.\nAssume `True` quando a receita se enquadra nessa situação e `False` caso contrário.\n",
-            "constraints": {
-              "required": true
-            }
-          },
-          {
-            "name": "ipva_principal",
-            "type": "boolean",
-            "title": "IPVA - Principal",
-            "description": "Indica se a receita corresponde à arrecadação principal do Imposto sobre a Propriedade de Veículos Automotores (IPVA).\nNão inclui multas e juros de mora, dívida ativa nem multas e juros de mora da dívida ativa.\nA identificação considera as mudanças na codificação das naturezas de receita ocorridas em 2018 e 2023.\nAssume `True` quando a receita se enquadra nessa situação e `False` caso contrário.\n",
-            "constraints": {
-              "required": true
-            }
-          },
-          {
-            "name": "irrf",
-            "type": "boolean",
-            "title": "IRRF - Bruto",
-            "description": "Indica se a receita corresponde à arrecadação bruta do Imposto de Renda Retido na Fonte (IRRF) pertencente ao Estado.\nInclui principal, multas e juros de mora, dívida ativa e multas e juros de mora da dívida ativa.\nA identificação considera a mudança na codificação das naturezas de receita ocorrida em 2018. Até 2017, apenas a arrecadação principal é identificada.\nAssume `True` quando a receita se enquadra nessa situação e `False` caso contrário.\n",
-            "constraints": {
-              "required": true
-            }
-          },
-          {
-            "name": "irrf_acessorias",
-            "type": "boolean",
-            "title": "IRRF - Receitas acessórias",
-            "description": "Indica se a receita corresponde às receitas acessórias do Imposto de Renda Retido na Fonte (IRRF) pertencente ao Estado.\nInclui multas e juros de mora, dívida ativa e multas e juros de mora da dívida ativa. Não inclui a arrecadação principal.\nAplica-se a partir do exercício de 2018.\nAssume `True` quando a receita se enquadra nessa situação e `False` caso contrário.\n",
-            "constraints": {
-              "required": true
-            }
-          },
-          {
-            "name": "irrf_principal",
-            "type": "boolean",
-            "title": "IRRF - Principal",
-            "description": "Indica se a receita corresponde à arrecadação principal do Imposto de Renda Retido na Fonte (IRRF) pertencente ao Estado.\nNão inclui multas e juros de mora, dívida ativa nem multas e juros de mora da dívida ativa.\nA identificação considera a mudança na codificação das naturezas de receita ocorrida em 2018.\nAssume `True` quando a receita se enquadra nessa situação e `False` caso contrário.\n",
-            "constraints": {
-              "required": true
-            }
-          },
-          {
-            "name": "itcd",
-            "type": "boolean",
-            "title": "ITCD - Bruto",
-            "description": "Indica se a receita corresponde à arrecadação bruta do Imposto sobre Transmissão Causa Mortis e Doação de Quaisquer Bens ou Direitos (ITCD).\nInclui principal, multas e juros de mora, dívida ativa e multas e juros de mora da dívida ativa.\nA identificação considera as mudanças na codificação das naturezas de receita ocorridas em 2018 e 2023. Em 2007, inclui também as naturezas usadas para registrar a cota-parte do FUNDEB, que passou a incluir o ITCD na base de cálculo.\nAssume `True` quando a receita se enquadra nessa situação e `False` caso contrário.\n",
-            "constraints": {
-              "required": true
-            }
-          },
-          {
-            "name": "itcd_acessorias",
-            "type": "boolean",
-            "title": "ITCD - Receitas acessórias",
-            "description": "Indica se a receita corresponde às receitas acessórias do Imposto sobre Transmissão Causa Mortis e Doação de Quaisquer Bens ou Direitos (ITCD).\nInclui multas e juros de mora, dívida ativa e multas e juros de mora da dívida ativa. Não inclui a arrecadação principal. Multas e juros de mora da dívida ativa são identificados apenas a partir de 2018.\nA identificação considera as mudanças na codificação das naturezas de receita ocorridas em 2018 e 2023. Em 2007, inclui também as naturezas usadas para registrar a cota-parte do FUNDEB.\nAssume `True` quando a receita se enquadra nessa situação e `False` caso contrário.\n",
-            "constraints": {
-              "required": true
-            }
-          },
-          {
-            "name": "itcd_principal",
-            "type": "boolean",
-            "title": "ITCD - Principal",
-            "description": "Indica se a receita corresponde à arrecadação principal do Imposto sobre Transmissão Causa Mortis e Doação de Quaisquer Bens ou Direitos (ITCD).\nNão inclui multas e juros de mora, dívida ativa nem multas e juros de mora da dívida ativa.\nA identificação considera as mudanças na codificação das naturezas de receita ocorridas em 2018 e 2023. Em 2007, inclui também a natureza usada para registrar a cota-parte do FUNDEB.\nAssume `True` quando a receita se enquadra nessa situação e `False` caso contrário.\n",
-            "constraints": {
-              "required": true
-            }
-          },
-          {
-            "name": "impostos",
-            "type": "boolean",
-            "title": "Impostos - Bruto",
-            "description": "Indica se a receita corresponde à arrecadação bruta de impostos do Estado.\nConsidera os seguintes impostos:\n- Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação (ICMS);\n- Imposto sobre a Propriedade de Veículos Automotores (IPVA);\n- Imposto sobre Transmissão Causa Mortis e Doação de Quaisquer Bens ou Direitos (ITCD);\n- Imposto de Renda Retido na Fonte (IRRF) pertencente ao Estado;\n- Imposto sobre Bens e Serviços (IBS), a partir de 2026.\nInclui principal, multas e juros de mora, dívida ativa e multas e juros de mora da dívida ativa.\nO cálculo é igual ao publicado nos Relatórios Resumidos da Execução Orçamentária (RREO) de 2014 a 2018. Os RREO de 2014 a 2017 discriminam apenas a arrecadação principal de cada imposto. A partir de 2018, consideram a arrecadação bruta.\nAssume `True` quando a receita se enquadra nessa situação e `False` caso contrário.\n",
-            "constraints": {
-              "required": true
-            }
           }
         ]
       }
@@ -1986,10 +1800,15 @@
       "mediatype": "text/csv",
       "compression": "gz",
       "encoding": "utf-8",
-      "hash": "sha256:3eeb9cd3fd7d3af54a560866595ec8a6a393bece1d918ea33bcddd7b7665b6c5",
-      "bytes": 12356556,
-      "fields": 57,
-      "rows": 222860,
+      "hash": "sha256:47d7beb3dd768f6b94151e066bc10d76815e2adf75adfcc012374030e4966b28",
+      "bytes": 12137875,
+      "fields": 56,
+      "rows": 223000,
+      "dialect": {
+        "csv": {
+          "delimiter": ","
+        }
+      },
       "schema": {
         "fields": [
           {
@@ -2490,15 +2309,6 @@
             "type": "number",
             "title": "Valor Retenção Não Processado",
             "description": "Valor, em reais, de Restos a Pagar não processado de Ordem de Pagamento.\n"
-          },
-          {
-            "name": "asps",
-            "type": "boolean",
-            "title": "Ações e Serviços Públicos de Saúde (ASPS)",
-            "description": "Indica se o registro compõe o cálculo do cumprimento do percentual mínimo de aplicação em Ações e Serviços Públicos de Saúde (ASPS). Para receitas, identifica as que integram a base de cálculo do mínimo. Para despesas, identifica as que podem ser computadas para fins do mínimo constitucional.\nA CF/88 determina que os Estados apliquem anualmente em ASPS recursos mínimos derivados da aplicação de percentuais sobre o produto da arrecadação dos impostos a que se refere o art. 155 e dos recursos de que tratam os arts. 157 e 159, inciso I, alínea a, e inciso II, deduzidas as parcelas transferidas aos Municípios.\nA LC 141/2012 regulamentou a CF/88 e estabeleceu as normas de cálculo do montante mínimo a ser aplicado, bem como o percentual mínimo de 12% ao ano.\nDe 2008 a 2011, as despesas da COPASA foram consideradas no atendimento constitucional. Como essas despesas não constam no orçamento fiscal, não podem ser obtidas nas bases de execução da despesa.\nA partir de 2023, considera-se que toda a despesa para o cumprimento do mínimo deve ser realizada na Fonte 10. Eventuais despesas realizadas na Fonte 15 não são computadas.\nAssume `True` quando o registro se enquadra nessa situação e `False` caso contrário.\n",
-            "constraints": {
-              "required": true
-            }
           }
         ]
       }
@@ -2512,10 +2322,15 @@
       "mediatype": "text/csv",
       "compression": "gz",
       "encoding": "utf-8",
-      "hash": "sha256:da1a554677726143896ad22932e6948789c55f17a31db81b36a2f67445b4d1d5",
-      "bytes": 16401,
-      "fields": 24,
-      "rows": 804,
+      "hash": "sha256:d69579e43dd3c74a62a2f1648db02c0676e934eda81faee386ad4e7b702df709",
+      "bytes": 15689,
+      "fields": 22,
+      "rows": 806,
+      "dialect": {
+        "csv": {
+          "delimiter": ","
+        }
+      },
       "schema": {
         "fields": [
           {
@@ -2716,29 +2531,11 @@
             "type": "number",
             "title": "Valor Despesa Liquidada a Pagar - Folha",
             "description": "Valor, em reais, do saldo a pagar processado de folha de pagamento.\n"
-          },
-          {
-            "name": "intra_saude",
-            "type": "boolean",
-            "title": "Intraorçamentária de saúde",
-            "description": "Indica se a despesa corresponde a uma operação intraorçamentária de Ações e Serviços Públicos de Saúde (ASPS).\nA LC 141/2012, que regulamenta o art. 198, § 2º da CF/88, determina que as despesas com ASPS sejam financiadas com recursos movimentados por meio dos fundos de saúde.\nDesde 2014, o Estado de Minas Gerais operacionaliza esse processo por meio de operações intraorçamentárias, com transação via Fundo Estadual de Saúde de toda a despesa executada pelas entidades da Administração Indireta.\nAssume `True` quando a despesa se enquadra nessa situação e `False` caso contrário.\n",
-            "constraints": {
-              "required": true
-            }
-          },
-          {
-            "name": "asps",
-            "type": "boolean",
-            "title": "Ações e Serviços Públicos de Saúde (ASPS)",
-            "description": "Indica se o registro compõe o cálculo do cumprimento do percentual mínimo de aplicação em Ações e Serviços Públicos de Saúde (ASPS). Para receitas, identifica as que integram a base de cálculo do mínimo. Para despesas, identifica as que podem ser computadas para fins do mínimo constitucional.\nA CF/88 determina que os Estados apliquem anualmente em ASPS recursos mínimos derivados da aplicação de percentuais sobre o produto da arrecadação dos impostos a que se refere o art. 155 e dos recursos de que tratam os arts. 157 e 159, inciso I, alínea a, e inciso II, deduzidas as parcelas transferidas aos Municípios.\nA LC 141/2012 regulamentou a CF/88 e estabeleceu as normas de cálculo do montante mínimo a ser aplicado, bem como o percentual mínimo de 12% ao ano.\nDe 2008 a 2011, as despesas da COPASA foram consideradas no atendimento constitucional. Como essas despesas não constam no orçamento fiscal, não podem ser obtidas nas bases de execução da despesa.\nA partir de 2023, considera-se que toda a despesa para o cumprimento do mínimo deve ser realizada na Fonte 10. Eventuais despesas realizadas na Fonte 15 não são computadas.\nAssume `True` quando o registro se enquadra nessa situação e `False` caso contrário.\n",
-            "constraints": {
-              "required": true
-            }
           }
         ]
       }
     }
   ],
   "owner_org": "secretaria-de-estado-de-planejamento-e-gestao-seplag",
-  "updated_at": "2026-12-12T00:40:17"
+  "updated_at": "2026-12-16T10:46:39"
 }

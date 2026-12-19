@@ -11,7 +11,7 @@
       "mediatype": "text/csv",
       "compression": "gz",
       "encoding": "utf-8",
-      "hash": "sha256:768993445cfaef8631fad516fb87f8824a8b08b18ed976e7928b70171b36a236",
+      "hash": "sha256:27c718f0f486dc350a2acc0d2ccbd06736c95dbf92ad57e5b28905a3c9f25104",
       "bytes": 399140,
       "fields": 36,
       "rows": 8681,
@@ -363,7 +363,7 @@
       "mediatype": "text/csv",
       "compression": "gz",
       "encoding": "utf-8",
-      "hash": "sha256:e0c0ce55a1ec1a4458bcb4ea382f65904e4a80b55b2c9e4bc46e3966cb3bfbfa",
+      "hash": "sha256:085977b05c53aaa9b100f5cb3fc617a5b2bd3d4fb26d96b205d463b97fe65db5",
       "bytes": 930618,
       "fields": 30,
       "rows": 39278,
@@ -666,8 +666,8 @@
       "mediatype": "text/csv",
       "compression": "gz",
       "encoding": "utf-8",
-      "hash": "sha256:f24ef0b84ba2d7cad0632ebd197f8724c49d636330417c3abef2d4b7f46f236e",
-      "bytes": 177151,
+      "hash": "sha256:efb75c340a9f71b4a0a84ed800029e008454e433c58ad1206a2ecf9b58de871f",
+      "bytes": 177284,
       "fields": 27,
       "rows": 3404,
       "dialect": {
@@ -937,8 +937,8 @@
       "mediatype": "text/csv",
       "compression": "gz",
       "encoding": "utf-8",
-      "hash": "sha256:9f14b4eb83f0279a3a5953008ad4728459e461af07dd2cceeeaa4bda4127cb46",
-      "bytes": 86260014,
+      "hash": "sha256:af2856c7bebb7178e30c06e96b39c27d1bf92ccea892881e58ea9adc1ca7dbae",
+      "bytes": 84792090,
       "fields": 46,
       "rows": 1112082,
       "dialect": {
@@ -1381,8 +1381,8 @@
       "mediatype": "text/csv",
       "compression": "gz",
       "encoding": "utf-8",
-      "hash": "sha256:a2c694966a619aeb19f74707c9240ef8b3a42b9b024fbb77d37939d3c7c0f9cb",
-      "bytes": 12066,
+      "hash": "sha256:c8651b68f94b6462ce987b5fa06f62563ac2ac8bcfa3b36d60dc17cb566a9d2b",
+      "bytes": 12061,
       "fields": 28,
       "rows": 471,
       "dialect": {
@@ -1671,7 +1671,7 @@
       "mediatype": "text/csv",
       "compression": "gz",
       "encoding": "utf-8",
-      "hash": "sha256:c1d6ddc68fcdccf6ab2d9ebfd7cbc33af0c9096ba96e2ce81fdc26c604e18826",
+      "hash": "sha256:972daef83bad359b842b597d376240ffb0f26232d2db594d2e490caebd8bd6a2",
       "bytes": 297668,
       "fields": 15,
       "rows": 9472,
@@ -1818,8 +1818,8 @@
       "mediatype": "text/csv",
       "compression": "gz",
       "encoding": "utf-8",
-      "hash": "sha256:37ed386b26f002f17159b177fc5bfae3cb5b46f1828a6240d38bccb598df98a5",
-      "bytes": 10885244,
+      "hash": "sha256:f26441c4ac13667ae6e7481cdc2350bdfa1a9ebe30e65f4890cc590963d0e6ad",
+      "bytes": 10907383,
       "fields": 56,
       "rows": 223126,
       "dialect": {
@@ -2340,7 +2340,7 @@
       "mediatype": "text/csv",
       "compression": "gz",
       "encoding": "utf-8",
-      "hash": "sha256:ec2fa7a548e25019b470646d3bbeec61875f4d22367bc061136b4f3052072653",
+      "hash": "sha256:2fc6067e200b3c03eaf79fe8185ea69d70896435a7131f9e4e8014153f5b7cdc",
       "bytes": 15691,
       "fields": 22,
       "rows": 806,
@@ -2555,5 +2555,5 @@
     }
   ],
   "owner_org": "secretaria-de-estado-de-planejamento-e-gestao-seplag",
-  "updated_at": "2026-12-18T13:18:22"
+  "updated_at": "2026-12-19T08:29:29"
 }
